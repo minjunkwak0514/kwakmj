@@ -1,22 +1,8 @@
-```markdown
-<!-- Animated Semiconductor Header -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A30,50:003B73,100:00D4FF&height=220&section=header&text=SEMICONDUCTOR%20ENGINEERING&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Designing%20the%20Future%20with%20Semiconductors&descAlignY=58&descSize=14" width="100%"/>
-
 # ⚡ KWAK MIN JUN
 
 ### Semiconductor Circuit Design Student
 
 **가천대학교 반도체설계학과**
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub!;Exploring+Semiconductor+Technology;Learning+Circuit+Design;Building+My+Engineering+Journey" />
-
-</div>
-
----
 
 ## 👨‍💻 ABOUT ME
 
